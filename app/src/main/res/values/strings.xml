@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Rezervacija_servisnega_termina</string>
+    <string name="zgoraj">Moj IT servis</string>
+    <string name="izberite">Izberite napravo</string>
+    <string name="za_katero">Za katero napravo potrebujete servis ?</string>
+    <string name="racunalnik">Racunalnik</string>
+    <string name="telefon">Telefon</string>
+    <string name="tiskalnik">Tiskalnik</string>
+    <string name="kako_poteka">Kako poteka rezervacija ?</string>
+    <string name="kako_poteka_tisk">Izberite napravo, potrdite obrazec in potrdite zahtevek.</string>
+    <string name="rezervacija">Rezervacija</string>
+    <string name="kontakt">Kontaktni podatki</string>
+    <string name="ime">Ime</string>
+    <string name="e">E- postni naslov</string>
+    <string name="vrsta">Vrsta posega</string>
+    <string name="opis">Opis tezave</string>
+    <string name="opis1">Diagnostika</string>
+    <string name="opis2">Popravilo</string>
+    <string name="opis3">Nadgradnja</string>
+    <string name="opis4">Drugo</string>
+</resources>
