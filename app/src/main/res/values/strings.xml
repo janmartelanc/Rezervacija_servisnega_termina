@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Moj IT servis</string>
+    <string name="naslov_izberi_napravo">Izberite napravo</string>
+    <string name="podnaslov_izberi_napravo">Za katero napravo potrebujete servis?</string>
+
+    <string name="naprava_racunalnik">Računalnik</string>
+    <string name="opis_racunalnik">Diagnostika, popravilo ali nadgradnja</string>
+    <string name="naprava_telefon">Telefon</string>
+    <string name="opis_telefon">Pregled in odprava napak</string>
+    <string name="naprava_tiskalnik">Tiskalnik</string>
+    <string name="opis_tiskalnik">Pomoč pri tiskanju in vzdrževanju</string>
+
+    <string name="kako_poteka_naslov">Kako poteka rezervacija?</string>
+    <string name="kako_poteka_opis">Izberite napravo, izpolnite obrazec in potrdite zahtevek.</string>
+
+    <string name="naslov_rezervacija_format">Rezervacija • %1$s</string>
+    <string name="naslov_kontaktni_podatki">Kontaktni podatki</string>
+    <string name="podnaslov_kontaktni_podatki">Vnesite podatke za rezervacijo termina.</string>
+
+    <string name="oznaka_ime">IME IN PRIIMEK</string>
+    <string name="namig_ime">Ana Novak</string>
+    <string name="oznaka_eposta">E-POŠTNI NASLOV</string>
+    <string name="namig_eposta">ana.novak@example.si</string>
+    <string name="oznaka_telefon">TELEFON</string>
+    <string name="namig_telefon">031 555 123</string>
+    <string name="oznaka_vrsta_posega">VRSTA POSEGA</string>
+    <string name="oznaka_opis_tezave">OPIS TEŽAVE</string>
+    <string name="namig_opis_tezave">Opišite težavo z napravo…</string>
+    <string name="namig_nadaljujte">Nadaljujte spodaj: termin in način kontakta.</string>
+
+    <string-array name="vrste_posega">
+        <item>Diagnostika</item>
+        <item>Popravilo</item>
+        <item>Nadgradnja</item>
+        <item>Drugo</item>
+    </string-array>
+
+    <string name="naslov_termin">Termin obiska</string>
+    <string name="podnaslov_termin">Izberite datum in uro.</string>
+    <string name="oznaka_datum">DATUM</string>
+    <string name="izberi_datum_gumb">Izberite datum</string>
+    <string name="oznaka_ura">IZBERITE URO</string>
+    <string name="izberi_uro_gumb">Izberite uro</string>
+
+    <string name="naslov_nacin_kontakta">Želeni način kontakta</string>
+    <string name="kontakt_eposta">E-pošta</string>
+    <string name="kontakt_klic">Telefonski klic</string>
+    <string name="kontakt_sms">SMS</string>
+    <string name="toast_izbran_kontakt">Izbran način kontakta: %1$s</string>
+
+    <string name="gumb_potrdi_rezervacijo">POTRDI REZERVACIJO</string>
+    <string name="opomba_naslov">Opomba</string>
+    <string name="opomba_besedilo">Rezervacija je demonstracijska; podatki se ne pošljejo servisu.</string>
+
+    <string name="napaka_obvezno_polje">Polje je obvezno.</string>
+    <string name="napaka_neveljavna_eposta">Vnesite veljaven e-poštni naslov.</string>
+    <string name="napaka_manjka_termin">Izberite datum in uro obiska.</string>
+    <string name="napaka_datum_preteklost">Datum ne sme biti v preteklosti.</string>
+    <string name="napaka_manjka_kontakt">Izberite želeni način kontakta.</string>
+
+    <string name="dialog_naslov">Potrditev zahtevka</string>
+    <string name="dialog_vprasanje">Želite potrditi rezervacijo?</string>
+    <string name="dialog_potrdi">POTRDI</string>
+    <string name="dialog_preklici">PREKLIČI</string>
+    <string name="toast_uspesna_oddaja">Rezervacija je bila uspešno oddana (demonstracija).</string>
+</resources>
